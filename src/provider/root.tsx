@@ -6,7 +6,7 @@ export const RootProvider = ({
   session,
 }: {
   children: React.ReactNode;
-  session: Session;
+  session: Session | null;
 }) => {
   return <AuthProvider session={session}>{children}</AuthProvider>;
 };
